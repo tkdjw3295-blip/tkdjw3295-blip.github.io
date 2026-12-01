@@ -207,19 +207,12 @@
     background:var(--accent);
     box-shadow: 0 0 0 3px var(--accent-dim);
   }
-  #app-header .tagline{
-  font-family:'Bebas Neue',sans-serif;
- font-size:22px;
- letter-spacing:4px;
- line-height:0.85;
-text-align:center;
-color:#FFC93D;
-transform:rotate(-2deg);
-text-shadow:
-  1px 1px 0 #000,
-  2px 2px 0 #000,
-  3px 3px 0 rgba(0,0,0,.45);
-}
+ #app-header .tagline{
+    font-family:'Bebas Neue',sans-serif;
+    font-size:16px; line-height:1.15; text-align:center;
+    letter-spacing:0.04em; font-weight:400; color:var(--accent);
+    white-space:nowrap; flex-shrink:0;
+  }
   .icon-btn{
     width:38px;height:38px;border-radius:12px;
     background:var(--surface-2);
