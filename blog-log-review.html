@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>3回の筋トレ記録をどう読み解くか：ベンチプレスの記録例｜IRON LOG</title>
+<link rel="canonical" href="https://tkdjw3295-blip.github.io/blog-log-review.html">
+<meta name="description" content="架空のベンチプレス3回分の記録を、重量・合計回数・総負荷量とメモで比較。IRON LOGで過去の日付を開いて次回を考える、画面付きの実践ガイド。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#111217; --surface:#1B1D24; --surface-2:#242730;
+    --accent:#FF5A36; --accent-2:#FFC93D;
+    --text:#F2F1EC; --text-dim:#9AA0AA; --line:#33363F;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0; background:var(--bg); color:var(--text); font-family:'Inter',-apple-system,sans-serif; line-height:1.9;}
+  .wrap{max-width:680px; margin:0 auto; padding:28px 20px 60px;}
+  header{display:flex; align-items:center; gap:10px; margin-bottom:8px;}
+  .plate{width:10px;height:10px;border-radius:50%; background:var(--accent); flex-shrink:0;}
+  h1.logo{font-family:'Bebas Neue',sans-serif; font-size:30px; letter-spacing:0.04em; margin:0;}
+  nav{display:flex; flex-wrap:wrap; gap:10px 18px; margin:22px 0 34px; padding-bottom:18px; border-bottom:1px solid var(--line); font-size:13.5px;}
+  nav a{color:var(--text-dim); text-decoration:none; font-weight:600;}
+  nav a:hover{color:var(--accent-2);}
+  .meta{font-size:12px; color:var(--text-dim); margin-bottom:6px;}
+  h1.title{font-family:'Bebas Neue',sans-serif; font-size:30px; letter-spacing:0.02em; margin:0 0 22px; line-height:1.15;}
+  h2{font-family:'Bebas Neue',sans-serif; font-size:22px; letter-spacing:0.03em; margin:32px 0 12px; color:var(--accent-2);}
+  h3{font-size:16px; font-weight:800; margin:18px 0 8px;}
+  p{font-size:15px; color:var(--text); margin:0 0 14px;}
+  ul, ol{margin:0 0 14px; padding-left:22px;}
+  li{font-size:15px; margin-bottom:7px;}
+  .card{background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:20px; margin-bottom:18px;}
+  .cta{display:inline-block; background:var(--accent); color:#1a0d08; font-weight:800; padding:13px 22px; border-radius:12px; text-decoration:none; margin-top:10px;}
+  footer{margin-top:50px; padding-top:20px; border-top:1px solid var(--line); font-size:12.5px; color:var(--text-dim);}
+  a{color:var(--accent-2);}
+
+  .demo-figures{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:20px 0 28px;align-items:start;}
+  .demo-frame{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px;}
+  .demo-frame img{display:block;width:100%;max-width:390px;height:auto;object-fit:contain;margin:auto;border-radius:10px;border:1px solid var(--line);}
+  .demo-frame figcaption{font-size:13px;line-height:1.65;color:var(--text-dim);margin-top:10px;}
+  .demo-single{max-width:360px;margin:20px auto;}
+  .demo-note{color:var(--text-dim);font-size:13px;}
+  .table-scroll{overflow-x:auto;padding-bottom:4px;margin:16px 0 24px;}
+  .data-table{border-collapse:collapse;width:100%;min-width:510px;font-size:14px;line-height:1.6;}
+  .data-table th,.data-table td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;}
+  .data-table th{background:var(--surface);color:var(--accent-2);}
+  .data-table td:nth-child(n+2){font-variant-numeric:tabular-nums;}
+  .formula{background:var(--surface);border-left:3px solid var(--accent);padding:12px 14px;margin:14px 0;font-weight:700;}
+  @media(max-width:460px){.demo-figures{grid-template-columns:1fr;}.demo-frame{max-width:360px;margin:auto;width:100%;}}
+
+  header .logo{font-family:"Bebas Neue",sans-serif;font-size:30px;letter-spacing:.04em;margin:0;font-weight:700;}
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3784660195076684"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="plate"></div>
+    <div class="logo">IRON LOG</div>
+  </header>
+  <nav>
+    <a href="./index.html">トップ（アプリを開く）</a>
+    <a href="./guide.html">使い方ガイド</a>
+    <a href="./blog.html">トレーニングコラム</a>
+    <a href="./about.html">このサイトについて</a>
+    <a href="./privacy.html">プライバシーポリシー</a>
+    <a href="./contact.html">お問い合わせ</a>
+  </nav>
+  <div class="meta">IRON LOG 実践ガイド／記録を活かす・最終更新日：2026年12月27日</div>
+  <h1 class="title">3回の筋トレ記録をどう読み解くか：ベンチプレスの記録例</h1>
+  <p class="demo-note">掲載画像はIRON LOGの実際の操作画面です。記録値・メモは説明用に作成した架空の例で、特定の人物の記録や推奨トレーニング強度ではありません。</p>
+
+  <p>前回より重くしたのに回数が減った。こういうとき、重さだけを見ていても、合計回数だけを見ていても、何が変わったか判断しづらいものです。今日は「同じ種目を3回記録する」という小さな例で、数字の見方を考えます。</p>
+  <h2>1. まず1セットずつ残す</h2>
+  <p>カレンダーから日付を開き、「＋」→胸→ベンチプレスを選択。40kg・10回を入力したら「この記録を追加」を押します。2セット目、3セット目もそれぞれ入力し、種目を記録に追加して、最後にカレンダーへ保存します。セット数が違う日も、そのまま記録するのがポイントです。</p>
+<div class="demo-figures"><figure class="demo-frame"><img src="./assets/guide/02-set-input.webp" width="390" height="540" loading="lazy" alt="40kg10回を入力したベンチプレス画面"><figcaption>1セットを入力した状態。重量と回数は別々の入力欄です。</figcaption></figure><figure class="demo-frame"><img src="./assets/guide/03-three-sets.webp" width="390" height="745" loading="lazy" alt="40kg10回が3セット並ぶ記録"><figcaption>3セット目には「フォームを意識」とメモを付けた例。</figcaption></figure></div>
+  <h2>2. 3日分を同じ表にして比べる</h2>
+  <p>下の表は、実際にアプリへ入力した架空の記録を整理したものです。総負荷量（重量×回数の合計）は、同じ種目を同じ条件で行った場合の比較の目安の一つです。アプリの記録を元に手計算しています。</p>
+  <div class="table-scroll"><table class="data-table"><thead><tr><th>記録日</th><th>重量</th><th>各セットの回数</th><th>合計回数</th><th>総負荷量</th></tr></thead><tbody>
+  <tr><td>12/13</td><td>40kg</td><td>10 / 10 / 8</td><td>28回</td><td>1,120kg</td></tr>
+  <tr><td>12/20</td><td>40kg</td><td>10 / 10 / 10</td><td>30回</td><td>1,200kg</td></tr>
+  <tr><td>12/27</td><td>42.5kg</td><td>8 / 8 / 8</td><td>24回</td><td>1,020kg</td></tr>
+  </tbody></table></div>
+  <div class="formula">12/20の例：40 × (10 + 10 + 10) = 1,200kg</div>
+  <p>13日から20日は重量を変えず、合計回数が2回増えました。27日は重量が増え、回数と総負荷量は減りました。この3回だけでは「強くなった」「弱くなった」とは言い切れません。フォーム、動作範囲、休憩、体調が同じかどうかでも変わります。数字は結論ではなく振り返りの材料です。</p>
+  <h2>3. カレンダーで見比べる</h2>
+  <p>記録のある日にはカレンダーにマークが表示されます。日付をタップするとセットごとの数値を確認できます。複数の日を順番に開いて比較するだけでも、ノートを探し直す手間がなくなります。</p>
+<div class="demo-figures"><figure class="demo-frame"><img src="./assets/guide/04-calendar.webp" width="390" height="420" loading="lazy" alt="12月13日、20日、27日に記録マークがあるカレンダー"><figcaption>架空の3日分を記録した状態。日付ごとに開いて確認します。</figcaption></figure><figure class="demo-frame"><img src="./assets/guide/05-day-detail.webp" width="390" height="844" loading="lazy" alt="12月20日のベンチプレス3セットとメモの詳細"><figcaption>12/20の詳細。回数や重量とあわせ、必要ならメモも開きます。</figcaption></figure></div>
+  <h2>4. 次の予定をメモする</h2>
+  <div class="card"><p><strong>例：次回は42.5kgで、フォームと休憩を揃えて記録を残す。</strong></p><p>これは記録例に対する振り返りで、誰にでも42.5kgをすすめる意味ではありません。無理なく扱える重量を選び、痛みや不安のある場合は中止して専門家に相談してください。</p></div>
+  <p>日付の「今日は何を鍛える？」欄には、胸の日、軽めの日、などの目印を残せます。セットのメモには「フォーム」「休憩」「体感」のように、後から比べる理由が分かる一言を残しておくと便利です。すべてを詳しく書く必要はありません。</p>
+  <h2>関連記事</h2>
+  <ul><li><a href="./guide.html">画面で分かるIRON LOGの使い方</a></li><li><a href="./blog-tracking-motivation.html">記録をつける意味と続けるコツ</a></li><li><a href="./blog-cardio-custom-log.html">有酸素運動と自由入力の記録例</a></li></ul>
+
+  <p style="margin-top:30px;"><a class="cta" href="./index.html">IRON LOGを開く →</a></p>
+  <footer>&copy; IRON LOG ｜ <a href="./blog.html">トレーニングコラム一覧へ</a> ｜ <a href="./about.html">運営者情報</a></footer>
+</div>
+</body>
+</html>
