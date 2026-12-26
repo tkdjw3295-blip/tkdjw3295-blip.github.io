@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>有酸素運動と自由入力の使い方：時間・速度・距離を記録する｜IRON LOG</title>
+<link rel="canonical" href="https://tkdjw3295-blip.github.io/blog-cardio-custom-log.html">
+<meta name="description" content="トレッドミルの時間・速度・傾斜、エアロバイクの負荷レベル、ウォーキングの自由入力をIRON LOGの実際の操作画面と架空の記録例で解説。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#111217; --surface:#1B1D24; --surface-2:#242730;
+    --accent:#FF5A36; --accent-2:#FFC93D;
+    --text:#F2F1EC; --text-dim:#9AA0AA; --line:#33363F;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0; background:var(--bg); color:var(--text); font-family:'Inter',-apple-system,sans-serif; line-height:1.9;}
+  .wrap{max-width:680px; margin:0 auto; padding:28px 20px 60px;}
+  header{display:flex; align-items:center; gap:10px; margin-bottom:8px;}
+  .plate{width:10px;height:10px;border-radius:50%; background:var(--accent); flex-shrink:0;}
+  h1.logo{font-family:'Bebas Neue',sans-serif; font-size:30px; letter-spacing:0.04em; margin:0;}
+  nav{display:flex; flex-wrap:wrap; gap:10px 18px; margin:22px 0 34px; padding-bottom:18px; border-bottom:1px solid var(--line); font-size:13.5px;}
+  nav a{color:var(--text-dim); text-decoration:none; font-weight:600;}
+  nav a:hover{color:var(--accent-2);}
+  .meta{font-size:12px; color:var(--text-dim); margin-bottom:6px;}
+  h1.title{font-family:'Bebas Neue',sans-serif; font-size:30px; letter-spacing:0.02em; margin:0 0 22px; line-height:1.15;}
+  h2{font-family:'Bebas Neue',sans-serif; font-size:22px; letter-spacing:0.03em; margin:32px 0 12px; color:var(--accent-2);}
+  h3{font-size:16px; font-weight:800; margin:18px 0 8px;}
+  p{font-size:15px; color:var(--text); margin:0 0 14px;}
+  ul, ol{margin:0 0 14px; padding-left:22px;}
+  li{font-size:15px; margin-bottom:7px;}
+  .card{background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:20px; margin-bottom:18px;}
+  .cta{display:inline-block; background:var(--accent); color:#1a0d08; font-weight:800; padding:13px 22px; border-radius:12px; text-decoration:none; margin-top:10px;}
+  footer{margin-top:50px; padding-top:20px; border-top:1px solid var(--line); font-size:12.5px; color:var(--text-dim);}
+  a{color:var(--accent-2);}
+
+  .demo-figures{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:20px 0 28px;align-items:start;}
+  .demo-frame{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px;}
+  .demo-frame img{display:block;width:100%;max-width:390px;height:auto;object-fit:contain;margin:auto;border-radius:10px;border:1px solid var(--line);}
+  .demo-frame figcaption{font-size:13px;line-height:1.65;color:var(--text-dim);margin-top:10px;}
+  .demo-single{max-width:360px;margin:20px auto;}
+  .demo-note{color:var(--text-dim);font-size:13px;}
+  .table-scroll{overflow-x:auto;padding-bottom:4px;margin:16px 0 24px;}
+  .data-table{border-collapse:collapse;width:100%;min-width:510px;font-size:14px;line-height:1.6;}
+  .data-table th,.data-table td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;}
+  .data-table th{background:var(--surface);color:var(--accent-2);}
+  .data-table td:nth-child(n+2){font-variant-numeric:tabular-nums;}
+  .formula{background:var(--surface);border-left:3px solid var(--accent);padding:12px 14px;margin:14px 0;font-weight:700;}
+  @media(max-width:460px){.demo-figures{grid-template-columns:1fr;}.demo-frame{max-width:360px;margin:auto;width:100%;}}
+
+  header .logo{font-family:"Bebas Neue",sans-serif;font-size:30px;letter-spacing:.04em;margin:0;font-weight:700;}
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3784660195076684"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="plate"></div>
+    <div class="logo">IRON LOG</div>
+  </header>
+  <nav>
+    <a href="./index.html">トップ（アプリを開く）</a>
+    <a href="./guide.html">使い方ガイド</a>
+    <a href="./blog.html">トレーニングコラム</a>
+    <a href="./about.html">このサイトについて</a>
+    <a href="./privacy.html">プライバシーポリシー</a>
+    <a href="./contact.html">お問い合わせ</a>
+  </nav>
+  <div class="meta">IRON LOG 実践ガイド／有酸素・自由入力・最終更新日：2026年12月27日</div>
+  <h1 class="title">有酸素運動と自由入力の使い方：時間・速度・距離を記録する</h1>
+  <p class="demo-note">掲載画像はIRON LOGの実際の操作画面です。記録値・メモは説明用に作成した架空の例で、特定の人物の記録や推奨トレーニング強度ではありません。</p>
+
+  <p>筋トレでは重量と回数が中心ですが、トレッドミルやウォーキングでは記録したい数字が違います。IRON LOGには有酸素運動用の入力欄と、項目を自分で作れる自由入力があります。機械ごとに表示される数字を残したい人のために、使い分けを紹介します。</p>
+  <h2>1. トレッドミルを記録する</h2>
+  <p>日付を選んで「＋」→有酸素→トレッドミルを選択すると、時間（分）・速度（km/h）・傾斜（%）の3項目が表示されます。運動後に機械の表示を確認して入力します。数値を固定したまま走った区間だけを記録する場合は、その区間の時間を入力すると後から比べやすくなります。</p>
+<figure class="demo-frame demo-single"><img src="./assets/guide/06-cardio-input.webp" width="390" height="560" loading="lazy" alt="トレッドミル20分、6km/h、傾斜2%、メモ付きの入力欄"><figcaption>例：20分、6km/h、傾斜2%。この値は操作説明用の架空データです。</figcaption></figure>
+  <p>速度が途中で変わるときは、区間ごとにセットとして追加する方法もあります。例えば5分・短いウォーミングアップ、15分・一定速度、のように分けておくと「何をしたか」を後日確認できます。ここでは消費カロリーや体力の効果は推定せず、運動条件そのものを記録します。</p>
+  <h2>2. 器具によって入力項目は違う</h2>
+  <div class="table-scroll"><table class="data-table"><thead><tr><th>種目</th><th>標準の入力項目</th><th>架空の記録例</th></tr></thead><tbody>
+  <tr><td>トレッドミル</td><td>時間・速度・傾斜</td><td>20分、6km/h、2%</td></tr>
+  <tr><td>エアロバイク</td><td>時間・負荷レベル・ケイデンス</td><td>15分、レベル5、70rpm</td></tr>
+  <tr><td>クロストレーナー</td><td>時間・負荷レベル</td><td>10分、レベル4</td></tr>
+  </tbody></table></div>
+  <p>負荷レベルはメーカーや機種によって意味が異なります。ジムの器具を変えたときは、同じレベルでも同一条件だと考えず、メモで区別すると記録の読み違いを防げます。</p>
+  <h2>3. 自由入力でウォーキングを作る</h2>
+  <p>「自由入力」→「種目を追加」で種目名を「ウォーキング」にします。記録する項目に「時間」、単位に「min」と入力して追加し、続けて項目「距離」、単位「km」を追加します。「この種目を追加」で保存すると、自分で決めた項目のテンキー入力へ進みます。</p>
+<figure class="demo-frame demo-single"><img src="./assets/guide/07-freeform-settings.webp" width="390" height="775" loading="lazy" alt="自由入力の種目名ウォーキング、時間minと距離kmの項目を設定した画面"><figcaption>必要な項目だけ作れます。画像は時間と距離の2項目の登録例です。</figcaption></figure>
+  <h2>4. 筋トレと一緒に見返す</h2>
+  <p>同じ日付に筋トレ、有酸素運動、自由入力の記録を保存できます。カレンダーを開けば「胸の日にどの運動を追加したか」を確認できます。距離と時間の条件が違う場合は単純に優劣を判断せず、後から同じ状況を再現できるように残しておくのがおすすめです。</p>
+<figure class="demo-frame demo-single"><img src="./assets/guide/08-mixed-log.webp" width="390" height="844" loading="lazy" alt="同じ日付にベンチプレス、トレッドミル、ウォーキングの記録が並ぶ画面"><figcaption>架空の複数種目を1日分として保存した例。</figcaption></figure>
+  <div class="card"><h3>注意：記録値は端末内</h3><p>IRON LOGの運動記録は端末のブラウザ内に保存されます。別の端末に自動で同期する機能はありません。記録を残したい場合は、ブラウザのデータ消去や端末変更の前に必要な内容を別途控えておいてください。</p></div>
+  <h2>関連記事</h2>
+  <ul><li><a href="./guide.html">画面付きの使い方ガイド</a></li><li><a href="./blog-log-review.html">3回の筋トレ記録を比較する</a></li><li><a href="./blog-cardio-diet.html">有酸素運動とダイエットの関係</a></li></ul>
+
+  <p style="margin-top:30px;"><a class="cta" href="./index.html">IRON LOGを開く →</a></p>
+  <footer>&copy; IRON LOG ｜ <a href="./blog.html">トレーニングコラム一覧へ</a> ｜ <a href="./about.html">運営者情報</a></footer>
+</div>
+</body>
+</html>

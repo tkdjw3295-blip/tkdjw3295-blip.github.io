@@ -51,6 +51,20 @@
   }
   footer{margin-top:50px; padding-top:20px; border-top:1px solid var(--line); font-size:12.5px; color:var(--text-dim);}
   a{color:var(--accent-2);}
+
+  .demo-figures{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:20px 0 28px;align-items:start;}
+  .demo-frame{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px;}
+  .demo-frame img{display:block;width:100%;max-width:390px;height:auto;object-fit:contain;margin:auto;border-radius:10px;border:1px solid var(--line);}
+  .demo-frame figcaption{font-size:13px;line-height:1.65;color:var(--text-dim);margin-top:10px;}
+  .demo-single{max-width:360px;margin:20px auto;}
+  .demo-note{color:var(--text-dim);font-size:13px;}
+  .table-scroll{overflow-x:auto;padding-bottom:4px;margin:16px 0 24px;}
+  .data-table{border-collapse:collapse;width:100%;min-width:510px;font-size:14px;line-height:1.6;}
+  .data-table th,.data-table td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;}
+  .data-table th{background:var(--surface);color:var(--accent-2);}
+  .data-table td:nth-child(n+2){font-variant-numeric:tabular-nums;}
+  .formula{background:var(--surface);border-left:3px solid var(--accent);padding:12px 14px;margin:14px 0;font-weight:700;}
+  @media(max-width:460px){.demo-figures{grid-template-columns:1fr;}.demo-frame{max-width:360px;margin:auto;width:100%;}}
 </style>
 </head>
 <body>
@@ -74,6 +88,7 @@
   </p>
 
   <h2>基本の記録方法</h2>
+  <p class="demo-note">以下の画像はIRON LOGの実際の画面で、説明用の架空データを入力して撮影したものです。</p>
   <div class="card">
     <div class="step"><div class="num">1</div><p style="margin:0;">カレンダー画面右下の「＋」ボタンをタップします。</p></div>
     <div class="step"><div class="num">2</div><p style="margin:0;">胸・背中・脚・肩・腕・腹・ヒップ・有酸素・エクササイズ・ストレッチ・自由入力の中から、鍛えた部位を選びます。</p></div>
@@ -82,6 +97,18 @@
     <div class="step"><div class="num">5</div><p style="margin:0;">記録が終わったら「カレンダーに記録する」で保存。あとはカレンダーの日付をタップすればいつでも見返せます。</p></div>
   </div>
 
+<div class="demo-figures"><figure class="demo-frame"><img src="./assets/guide/01-body-part.webp" width="390" height="844" loading="lazy" alt="IRON LOGの部位選択画面、胸・背中・脚・ヒップ・肩・腕などのボタン"><figcaption>①鍛えた部位を選び、種目一覧へ進みます。過去の日付を選んだ場合は保存日が上部に表示されます。</figcaption></figure><figure class="demo-frame"><img src="./assets/guide/02-set-input.webp" width="390" height="540" loading="lazy" alt="ベンチプレスの重量40kg、回数10repsを入力したIRON LOG画面"><figcaption>②入力欄をタップして数値を入れ、「この記録を追加」で1セットを追加します。</figcaption></figure></div><div class="demo-figures"><figure class="demo-frame"><img src="./assets/guide/03-three-sets.webp" width="390" height="745" loading="lazy" alt="ベンチプレス40kg10回を3セット入力した画面"><figcaption>③同じ種目のセットを入力し終えたら「この種目を記録に追加」を押し、最後にカレンダーへ保存します。</figcaption></figure><figure class="demo-frame"><img src="./assets/guide/05-day-detail.webp" width="390" height="844" loading="lazy" alt="12月20日に保存されたベンチプレス40kg10回3セットの詳細"><figcaption>④記録がある日付をタップすると内容が開きます。重量や回数をタップして修正できます。</figcaption></figure></div>
+  <h2>記録例：前回の自分と比べる</h2>
+  <p>例えば、ベンチプレスの記録を以下のように残すと、次回は「重さを増やすか」「同じ重さで回数を増やすか」を数字から考えやすくなります。以下は操作のための架空の例です。実際の重量は無理のない範囲にしてください。</p>
+  <div class="card">
+    <p><strong>前回：</strong>40kg × 10回、10回、8回（計28回）</p>
+    <p><strong>今回：</strong>40kg × 10回、10回、10回（計30回）</p>
+    <p>同じ重量で合計回数が2回増えています。フォームや疲労の状態もメモして、次のトレーニングを判断する材料にしましょう。重量・回数だけで成長や安全性が決まるわけではありません。</p>
+    <a href="./index.html">アプリで記録してみる →</a>
+  </div>
+  <p>もう少し詳しく数字を比べたい方は、<a href="./blog-log-review.html">3回の筋トレ記録をどう読み解くか</a>を参考にしてください。</p>
+  <h2>ホーム画面に追加する</h2>
+  <p>スマホのブラウザのメニューから「ホーム画面に追加」またはインストールに相当する項目を選ぶと、アプリ感覚で起動できます。項目名はブラウザによって異なります。記録は同じブラウザ・端末で確認してください。</p>
   <h2>部位ごとの使い分け</h2>
   <h3>筋トレ種目（胸・背中・脚・肩・腕・腹・ヒップ）</h3>
   <p>
@@ -100,6 +127,7 @@
     「距離」「心拍数」「時間」など好きな項目を組み合わせて記録できます。
   </p>
 
+  <p>時間・速度・傾斜の記録や、自分で種目を作る方法は、<a href="./blog-cardio-custom-log.html">有酸素運動・自由入力の記録例</a>で画面付きで解説しています。</p>
   <h2>記録を長く続けるための3つのコツ</h2>
   <ol>
     <li>
@@ -123,6 +151,15 @@
     <a href="./privacy.html">プライバシーポリシー</a>をご覧ください。
   </p>
 
+  <h2>よくある質問</h2>
+  <div class="card">
+    <h3>別のスマホでも記録を見られますか？</h3>
+    <p>現在は端末・ブラウザ内に保存する方式で、アカウント同期はありません。別端末や別ブラウザには自動で引き継がれません。必要な記録は、端末変更やサイトデータの削除前に内容を別途控えてください。</p>
+    <h3>過去の日付に記録できますか？</h3>
+    <p>カレンダーで記録したい日付をタップし、その日の詳細画面の「＋」から入力すると、その日付に保存されます。</p>
+    <h3>入力した内容を変更できますか？</h3>
+    <p>カレンダーから日付を開き、記録中の重量・回数などの数値をタップすると編集できます。不要な記録の削除も可能ですが、削除する前に対象の日付と種目をご確認ください。</p>
+  </div>
   <p style="margin-top:30px;">
     <a class="cta" href="./index.html">アプリを開く →</a>
   </p>
